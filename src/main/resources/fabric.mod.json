@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "liquidglass",
+  "version": "${version}",
+  "name": "LiquidGlass Client",
+  "description": "A modular Fabric client with a ReGlass-powered Liquid Glass Click GUI.",
+  "authors": ["Rgb407"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.rgb407.liquidglass.client.LiquidGlassClient"
+    ]
+  },
+  "mixins": [
+    "liquidglass.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*",
+    "reglass": ">=1.1.0"
+  }
+}
