@@ -23,7 +23,7 @@ public final class LiquidGlassClient implements ClientModInitializer {
                 "key.liquidglass.open_gui",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_RIGHT_SHIFT,
-                "category.liquidglass"
+                "key.category.liquidglass"
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
