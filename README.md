@@ -27,13 +27,13 @@ The project starts with a Liquid Glass Click GUI built on the ReGlass rendering 
 On Windows:
 
 ```powershell
-.gradlew.bat build
+.\\gradlew.bat build
 ```
 
 Run the development client:
 
 ```powershell
-.gradlew.bat runClient
+.\\gradlew.bat runClient
 ```
 
 The built mod jar is written to `build/libs/`.
